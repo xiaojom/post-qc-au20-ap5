@@ -1,0 +1,77 @@
+PosT-QC Free Use, No Resale License, version 1.0
+
+Copyright (c) xiaojom (github.com/xiaojom/post-qc-au20-ap5)
+
+"The package" means everything here: program code, guides, workflow and
+pictures, whole or in part, changed or unchanged.
+
+
+1. NOT AN OFFICIAL TOOL
+
+The package is independent work. It is not made, checked, approved or
+supported by CHCNAV or by any other manufacturer. CHCNAV, AU20, AP5, CoPre
+and other names belong to their owners. They are used here only to say which
+equipment and software the package works with. Do not ask the manufacturer
+for support of this package.
+
+
+2. WHAT YOU MAY DO, FREE OF CHARGE
+
+- Use the package for any purpose, including paid survey and mapping projects.
+- Keep, deliver and sell the results of your work made with its help, such as
+  trajectories, point clouds, drawings and reports.
+- Copy and change the package for your own use.
+- Give the package, changed or not, to others free of charge. Include this
+  license, and say clearly what you changed.
+
+
+3. WHAT YOU MAY NOT DO
+
+- Sell, rent or license the package for money, changed or not.
+- Put the package into other software, a device, a subscription, an online
+  service or a bundle that is sold or offered for money.
+- Remove this license, or present the package as an official tool of a
+  manufacturer.
+
+Charging for your survey or data processing work is allowed. Charging for the
+package itself is not. For anything else, ask the copyright holder first.
+
+
+4. EXPERIMENTAL USE, RISK AND CHECKING
+
+This tool and its workflow are experimental. They have not been tested in a wide
+range of situations, and they can introduce errors into your data. Ask a
+qualified specialist, and check the data before and after use.
+
+A wrong trajectory adjustment can make survey data worse. You use the package
+at your own risk, and you decide if a result is good enough to use.
+
+- Before use: back up the original files, read START-HERE.md and GUIDELINE.md,
+  and test on a small part of the job.
+- After use: check the result, with ground control and check points where
+  accuracy matters, before you deliver it or build on it.
+
+Do not use a result without this check where an error could cause injury,
+damage or financial loss.
+
+
+5. NO WARRANTY, NO LIABILITY
+
+The package is provided "as is", without warranty of any kind, including
+fitness for a purpose, accuracy and freedom from errors. As far as the law
+allows, the copyright holder and contributors are not liable for any loss or
+damage that comes from the package or its use, including lost data, repeated
+field work, delay and claims by others.
+
+
+6. OTHER PEOPLE'S SOFTWARE AND PICTURES
+
+CoPre, its libraries, and the Python packages that setup.bat downloads are not
+part of this package. Their own licenses apply. Product pictures and names of
+CHCNAV belong to CHCNAV; this license gives no rights to them.
+
+
+7. END OF PERMISSION
+
+If you break section 3, your permission ends. It returns when you stop and
+correct it. Sections 1, 4 and 5 stay in force.

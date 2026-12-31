@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+# job data and unit calibrations never belong here
+tool/calib/
+*.PosT
+*.ts
+*.ltp
+*.EP
+*.las
+*.laz
+*.prj
+*.npz
